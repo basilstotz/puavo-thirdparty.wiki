@@ -1,1 +1,1 @@
-ergewrtwertwertwert [[Link Text|Home]]
+ergewrtwertwertwert [[Link Text|Homes]]
